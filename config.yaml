@@ -1,0 +1,15 @@
+server:
+  base_url: http://localhost:8080/v1
+
+datasets:
+  - humaneval
+  #- mbpp
+
+benchmark:
+  max_tokens: 4096
+  timeout: 180
+
+models:
+  - glm-4.7-flash
+  - joyai-flash
+  - qwen3-coder-next

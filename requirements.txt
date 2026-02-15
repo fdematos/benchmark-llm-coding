@@ -1,0 +1,3 @@
+evalplus @ git+https://github.com/evalplus/evalplus
+pyyaml
+tabulate
